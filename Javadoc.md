@@ -3,7 +3,7 @@
 # Vincular el `JavaDoc` de la api:
 Para poder ver el `JavaDoc` de las clases, métodos y atributos de la clase es necesario vincularla en 
 el `Build Path` de la api.
-> [!NOTE]
+> Nota:
 > Actualmente, el `JavaDoc` incluido **NO** es compatible con IntelliJ IDEA.
 
 En Eclipse IDE se siguen los siguientes pasos:
