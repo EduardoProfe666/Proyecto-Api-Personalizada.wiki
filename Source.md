@@ -3,7 +3,7 @@
 # Vincular el `Archivo Source` de la api:
 Para poder ver el código fuente de las clases de la api es necesario vincular 
 el archivo source a la api en el `Build Path` del proyecto.
-> [!NOTE]
+> Nota:
 > En el caso de IntelliJ IDEA no es necesario 
 este procedimiento, puesto que incluye un motor de De-compilación de `.class` embebido.
 
@@ -13,5 +13,5 @@ En Eclipse IDE se siguen los siguientes pasos:
 3. Editar la localización del `Source attachment`.
 4. Seleccionar `External location` y a través de `External Folder` buscar la carpeta `src` del código fuente del proyecto. 
 
-> **Tutorial en IntelliJ IDEA:**
+> **Tutorial en Eclipse IDE:**
 > <img alt="Descarga Github" src="assets/gif/source.gif" width="100%">
