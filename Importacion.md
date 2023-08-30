@@ -1,7 +1,7 @@
 <img src="assets/img/banner.png" width="100%">
 
 # Importación de la api:
-Una vez descarga la `api/apiLite.jar` es necesario vincularla al proyecto. 
+Una vez descargada la `api/apiLite.jar` es necesario vincularla al proyecto. 
 
 En Eclipse IDE se siguen los siguientes pasos:
 1. Copiar el fichero `api/apiLite.jar` en el proyecto que se va a emplear.
