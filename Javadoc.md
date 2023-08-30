@@ -13,5 +13,5 @@ En Eclipse IDE se siguen los siguientes pasos:
 4. Seleccionar `JavaDoc URL` y buscar en el explorador la carpeta (**NO .rar**) donde se encuentra el `JavaDoc` de la api.
 5. Presione `Validate` para comprobar si fue correctamente agregada.
 
-> **Tutorial en Eclipse:**
+> **Tutorial en Eclipse IDE:**
 > <img alt="Descarga Github" src="assets/gif/javadoc.gif" width="100%">
