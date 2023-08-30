@@ -7,7 +7,7 @@ Para su uso solo es necesario adicionarle el comportamiento de como se generan n
 de la lista (los elementos que se van a mostrar en el `JTable`); definir el número de columnas y sus respectivos nombres en el constructor de la 
 clase hija; además se parametriza el modelo con el objeto atómico de las listas.
 
-Índice de contenido:
+**Índice de contenido**:
 - [Métodos implementados](#métodos-implementados)
 - [Métodos a implementar](#métodos-a-implementar)
 - [Ejemplo de uso](#ejemplo-de-uso)
@@ -15,7 +15,7 @@ clase hija; además se parametriza el modelo con el objeto atómico de las lista
 - [Clases utilizadas (Importaciones)](#clases-utilizadas-importaciones)
 
 ## Métodos implementados:
-Listado de métodos:
+**Listado de métodos**:
 - [`eliminarFilas()`](#eliminar-filas)
 - [`actualizar(List, Comparator)`](#actualizar-dado-list-y-comparator)
 - [`actualizar(List)`](#actualizar-dado-list)
@@ -53,7 +53,7 @@ otro comportamiento sobreescribir este método.
 
 
 ## Métodos a implementar:
-Listado de métodos:
+**Listado de métodos**:
 - [`adicionar(T)`](#adicionar)
 
 ### Adicionar:
