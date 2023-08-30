@@ -7,5 +7,5 @@ Incluye tutoriales para los entornos de desarrollo `IntelliJ IDEA` y `Eclipse ID
 
 La wiki se encuentra en construcción por lo que es incompleta e inconsistente.  
 
-> [!NOTE]
+> Nota:
 > Algunas imágenes tardan un tiempo prolongado en cargarse en dependencia de la velocidad de conexión a Intenet.
