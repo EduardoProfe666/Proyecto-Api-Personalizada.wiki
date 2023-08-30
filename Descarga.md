@@ -28,7 +28,7 @@ Este método sigue los siguientes pasos:
 la versión `lite`.
 2. Descarga el archivo `.rar` o los elementos dentro: `api/apiLite.jar` y `apiDoc/apiLiteDoc.rar`
 
-> [!NOTE]
+> Nota:
 > Recuerda tener una cuenta de Google en tu dispositivo para facilitar la descarga.
 
 > **Tutorial:**
