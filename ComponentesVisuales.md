@@ -32,7 +32,7 @@ Para poder usar los componentes visuales de la api es necesario importarlos al c
 un `JFrame`. 
 
 > Nota:
-> Algunos componentes visuales como [`Notificaciones`](Notificaciones.md) y [`NotificacionesModernas`](NotificacionesModernas.md)
+> Algunos componentes visuales como [`Notificaciones`](Notificaciones) y [`NotificacionesModernas`](NotificacionesModernas)
 > tienen otros métodos para poder ser utilizados.
 
 Para lograr esto en Eclipse IDE se pueden seguir los siguientes pasos (`JFrame`):
