@@ -1,6 +1,6 @@
 ### Índice de Contenido
-- [Página Principal](Home.md)
-- [Bibliotecas usadas](Bibliotecas.md)
+- [Página Principal](Home)
+- [Bibliotecas usadas](Bibliotecas)
 - [Descarga de la api](Descarga.md)
 - [Importación de la api](Importacion.md)
 - [Vinculación del `JavaDoc`](Javadoc.md)
