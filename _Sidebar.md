@@ -39,7 +39,7 @@
     - [`Busqueda`](Busqueda)
     - [`Ordenamiento`](Ordenamiento)
   - [Modelos](Modelos)
-    - [ModeloPrincipalTableModel](ModeloPrincipalTableModel)
+    - [`ModeloPrincipalTableModel`](ModeloPrincipalTableModel)
 
 > Nota:
 > Algunas imágenes tardan un tiempo prolongado en cargarse en dependencia de la velocidad de conexión a Intenet.
