@@ -43,7 +43,7 @@ generar los 11 dígitos del ci:
   > ```
 
 ### Generar CI dado Sexo y un rango de edades:
-**Arquetipo:** `generarCICubano(Sexo, int, int)`
+- **Arquetipo:** `generarCICubano(Sexo, int, int)`
 - **Parámetros:** `Sexo` y rango de edades
 - **Descripción:** Permite generar de forma aleatoria un ci cubano válido con `Sexo` dado y una edad aleatoria en el rango entre edadMin y edadMax.
 - **Particularidades:** Si sexo es `null`, o edadMax o edadMin son menores que 0, o edadMin > edadMax, se lanza un `IllegalArgumentException`. 
@@ -53,7 +53,7 @@ generar los 11 dígitos del ci:
   > ```
 
 ### Generar Listado de CI dado cantidad, Sexo y un rango de edades:
-**Arquetipo:** `generarListadoCICubano(int, Sexo, int, int)`
+- **Arquetipo:** `generarListadoCICubano(int, Sexo, int, int)`
 - **Parámetros:** Cantidad de ci, `Sexo` y rango de edades
 - **Descripción:** Permite generar un listado con una cantidad determinada de ci cubanos únicos y de forma aleatoria. 
 Se generarán con el `Sexo` dado y una edad aleatoria en el rango entre edadMin y edadMax.
@@ -64,7 +64,7 @@ Se generarán con el `Sexo` dado y una edad aleatoria en el rango entre edadMin 
   > ```
 
 ### Generar informe txt de listado de CI dado cantidad, Sexo y rango de edades:
-**Arquetipo:** `generarInformeListadoCiCubano(int, Sexo, int, int)`
+- **Arquetipo:** `generarInformeListadoCiCubano(int, Sexo, int, int)`
 - **Parámetros:** Cantidad de ci, `Sexo` y rango de edades
 - **Descripción:** Permite generar un txt en la carpeta raíz que contiene un listado con una cantidad determinada de ci cubanos únicos y de forma aleatoria. Se generarán con el `Sexo` dado y una edad aleatoria en el rango entre edadMin y edadMax.
 Este archivo se crea con el nombre **Listado_Ci_Generados.txt**. Al crearse, se imprime por consola la ruta del archivo generado.
