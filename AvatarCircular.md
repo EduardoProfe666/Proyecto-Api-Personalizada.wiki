@@ -10,7 +10,7 @@ Este es un componente personalizado cuya idea original se encuentra en [este rep
 > **Preview de Componente en la Prueba Visual:**
 > <img src="assets/gif/avatar-circular.gif" width="100%">
 
-**Índice de Contenido**
+## Índice de Contenido
 - [Constructores](#constructores)
 - [Atributos de interés](#atributos-de-interés)
 - [Métodos implementados](#métodos-de-interés-)
@@ -102,7 +102,7 @@ se mantiene el valor anteriormente guardado.
 
 ### Setter de Tamaño del Borde:
 - **Arquetipo:** `setTamBorde(int)`
-- **Parámetros:** `int` grosor del borde
+- **Parámetros:** `int` grosor del borde.
 - **Descripción:** Permite cambiar el tamaño o grosor del borde del avatar. 
 - **Particularidades:** **No** se guardan los grosores menores que 0, sino que se mantiene
 el valor anteriormente guardado.
