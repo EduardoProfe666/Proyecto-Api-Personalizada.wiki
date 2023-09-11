@@ -9,7 +9,7 @@ El acceso a estos métodos es de manera estática. Por ejemplo:
 boolean b = Validaciones.validarNumeroRango(20.3,19,25);
 ```
 
-**Índice de contenido**:
+## Índice de contenido:
 - [Métodos implementados](#métodos-implementados)
 - [Código Fuente](#código-fuente)
 - [Clases utilizadas (Importaciones)](#clases-utilizadas-importaciones)
