@@ -1,6 +1,6 @@
 <img src="assets/img/banner.png" width="100%">
 
-# GeneradorCICubano:
+# GeneradorContraseñas:
 Clase de utilidades que permite la generación de contraseñas de longitud y tipo variable.
 
 El acceso a estos métodos es de manera estática. Por ejemplo:
