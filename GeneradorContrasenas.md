@@ -8,7 +8,7 @@ El acceso a estos métodos es de manera estática. Por ejemplo:
 String pass = GeneradorContraseñas.generarContraseña(TipoContraseña.ALFABETICA);
 ```
 
-**Índice de contenido**:
+## Índice de contenido:
 - [Métodos implementados](#métodos-implementados)
 - [Enums](#enums)
 - [Código Fuente](#código-fuente)
