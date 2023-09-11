@@ -24,7 +24,7 @@ Este componente se visualiza mejor con los lafs de FlatLaf.
 ### Constructor vacío:
 - **Arquetipo:** `BotonAnimacion()`
 - **Descripción:** Permite construir el componente visual `BotonAnimacion`.
-  - **Particularidades:** El componente es creado con `background` de color blanco, y con un [color de efecto](#color-de-efecto) con `rgb(173,173,173)`
+- **Particularidades:** El componente es creado con `background` de color blanco, y con un [color de efecto](#color-de-efecto) con `rgb(173,173,173)`
 - > **Ejemplo de uso:**
   > ```java
   > BotonAnimacion btn = new BotonAnimacion();
