@@ -16,11 +16,11 @@ String pass = GeneradorContraseñas.generarContraseña(TipoContraseña.ALFABETIC
 
 
 ## Métodos implementados:
-- [Genera contraseña dado un TipoContraseña](#genera-contraseña-dado-un-tipocontraseña)
+- [Generar contraseña dado un TipoContraseña](#generar-contraseña-dado-un-tipocontraseña)
 - [Generar contraseña dado una longitud y un TipoContraseña](#generar-contraseña-dado-una-longitud-y-un-tipocontraseña)
 - [Generar contraseña dado una longitud y una piscina de caracteres](#generar-contraseña-dado-una-longitud-y-una-piscina-de-caracteres)
 
-### Genera contraseña dado un TipoContraseña:
+### Generar contraseña dado un TipoContraseña:
 - **Arquetipo:** `generarContraseña(TipoContraseña)`
 - **Parámetros:** `TipoContraseña`
 - **Descripción:** Permite generar una contraseña de longitud variable, teniendo como extremos `LONGITUD_MINIMA`(10) y 
