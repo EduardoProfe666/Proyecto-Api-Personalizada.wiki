@@ -1,6 +1,6 @@
 <img src="assets/img/banner.png" width="100%">
 
-# GeneradorCICubano:
+# GeneradorNombres:
 Clase de utilidades que permite la generación de nombres femeninos y masculinos, sus respectivos apellidos, y otras funcionalidades. 
 
 **!!! IMPORTANTE !!!:**
@@ -13,7 +13,7 @@ El acceso a estos métodos es de manera estática. Por ejemplo:
 String nombre = GeneradorNombres.generarNombre(Sexo.Masculino, Complejidad.SIMPLE);
 ```
 
-**Índice de contenido**:
+## Índice de contenido:
 - [Piscinas de Datos](#piscinas-de-datos)
 - [Métodos implementados](#métodos-implementados)
 - [Enums](#enums)

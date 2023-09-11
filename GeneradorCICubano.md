@@ -8,7 +8,7 @@ El acceso a estos métodos es de manera estática. Por ejemplo:
 String ci = GeneradorCICubano.generarCICubano(Sexo.Masculino, 23);
 ```
 
-**Índice de contenido**:
+## Índice de contenido:
 - [Formato de CI cubano](#formato-de-ci-cubano)
 - [Métodos implementados](#métodos-implementados)
 - [Enums](#enums)

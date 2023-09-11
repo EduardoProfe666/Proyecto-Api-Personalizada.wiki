@@ -1,6 +1,6 @@
 <img src="assets/img/banner.png" width="100%">
 
-# GeneradorCICubano:
+# GeneradorContraseñas:
 Clase de utilidades que permite la generación de contraseñas de longitud y tipo variable.
 
 El acceso a estos métodos es de manera estática. Por ejemplo:
@@ -8,7 +8,7 @@ El acceso a estos métodos es de manera estática. Por ejemplo:
 String pass = GeneradorContraseñas.generarContraseña(TipoContraseña.ALFABETICA);
 ```
 
-**Índice de contenido**:
+## Índice de contenido:
 - [Métodos implementados](#métodos-implementados)
 - [Enums](#enums)
 - [Código Fuente](#código-fuente)
@@ -16,11 +16,11 @@ String pass = GeneradorContraseñas.generarContraseña(TipoContraseña.ALFABETIC
 
 
 ## Métodos implementados:
-- [Genera contraseña dado un TipoContraseña](#genera-contraseña-dado-un-tipocontraseña)
+- [Generar contraseña dado un TipoContraseña](#generar-contraseña-dado-un-tipocontraseña)
 - [Generar contraseña dado una longitud y un TipoContraseña](#generar-contraseña-dado-una-longitud-y-un-tipocontraseña)
 - [Generar contraseña dado una longitud y una piscina de caracteres](#generar-contraseña-dado-una-longitud-y-una-piscina-de-caracteres)
 
-### Genera contraseña dado un TipoContraseña:
+### Generar contraseña dado un TipoContraseña:
 - **Arquetipo:** `generarContraseña(TipoContraseña)`
 - **Parámetros:** `TipoContraseña`
 - **Descripción:** Permite generar una contraseña de longitud variable, teniendo como extremos `LONGITUD_MINIMA`(10) y 

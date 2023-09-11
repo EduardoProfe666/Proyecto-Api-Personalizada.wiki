@@ -11,7 +11,7 @@ try{
 } catch(UnsupportedLookAndFeelException e) {}
 ```
 
-**Índice de contenido**:
+## Índice de contenido:
 - [Métodos implementados](#métodos-implementados)
 - [Listado de Look and Feels](#listado-de-look-and-feels)
 - [Prueba Visual](#prueba-visual)
