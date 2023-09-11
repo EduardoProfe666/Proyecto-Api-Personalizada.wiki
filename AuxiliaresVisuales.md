@@ -8,7 +8,7 @@ El acceso a estos métodos es de manera estática. Por ejemplo:
 Icon icono = AuxiliaresVisuales.ajustarImagen(new Dimension(50,50), ClaseBase.class.getResource("/img/icono.png"));
 ```
 
-**Índice de contenido**:
+## Índice de contenido :
 - [Métodos implementados](#métodos-implementados)
 - [Código Fuente](#código-fuente)
 - [Clases utilizadas (Importaciones)](#clases-utilizadas-importaciones)
