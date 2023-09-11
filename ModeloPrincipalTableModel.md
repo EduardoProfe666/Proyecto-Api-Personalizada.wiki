@@ -7,7 +7,7 @@ Para su uso solo es necesario adicionarle el comportamiento de como se generan n
 de la lista (los elementos que se van a mostrar en el `JTable`); definir el número de columnas y sus respectivos nombres en el constructor de la 
 clase hija; además se parametriza el modelo con el objeto atómico de las listas.
 
-**Índice de contenido**:
+## Índice de contenido:
 - [Métodos implementados](#métodos-implementados)
 - [Métodos a implementar](#métodos-a-implementar)
 - [Ejemplo de uso](#ejemplo-de-uso)
