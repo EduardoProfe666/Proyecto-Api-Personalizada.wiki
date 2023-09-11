@@ -1,6 +1,6 @@
 <img src="assets/img/banner.png" width="100%">
 
-# Auxiliares:
+# AuxiliaresVisuales:
 Clase de utilidades que contiene algunos métodos auxiliares para las interfaces gráficas en `Java Swing`.
 
 El acceso a estos métodos es de manera estática. Por ejemplo:
