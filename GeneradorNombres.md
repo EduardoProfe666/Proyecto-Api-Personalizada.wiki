@@ -1,6 +1,6 @@
 <img src="assets/img/banner.png" width="100%">
 
-# GeneradorCICubano:
+# GeneradorNombres:
 Clase de utilidades que permite la generación de nombres femeninos y masculinos, sus respectivos apellidos, y otras funcionalidades. 
 
 **!!! IMPORTANTE !!!:**
