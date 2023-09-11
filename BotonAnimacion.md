@@ -1,7 +1,7 @@
 <img src="assets/img/banner.png" width="100%">
 
 # BotonAnimacion:
-Clase que permitirá el modelado de un botón con animación al ser presionado.
+Clase visual que permite el modelado de un botón con animación al ser presionado.
 
 Esta clase hereda de `JButton`.
 
