@@ -10,8 +10,7 @@ String ci = "05112568423";
 Date fechaNacimiento = Auxiliares.convertirFechaNacimientoCiDate(ci);
 ```
 
-**Índice de contenido**:
-Los métodos disponibles son:
+## Índice de contenido:
 - [Métodos implementados](#métodos-implementados)
 - [Código Fuente](#código-fuente)
 - [Clases utilizadas (Importaciones)](#clases-utilizadas-importaciones)
