@@ -13,7 +13,7 @@ El acceso a estos métodos es de manera estática. Por ejemplo:
 String nombre = GeneradorNombres.generarNombre(Sexo.Masculino, Complejidad.SIMPLE);
 ```
 
-**Índice de contenido**:
+## Índice de contenido:
 - [Piscinas de Datos](#piscinas-de-datos)
 - [Métodos implementados](#métodos-implementados)
 - [Enums](#enums)
