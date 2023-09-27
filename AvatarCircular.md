@@ -83,7 +83,6 @@ el avatar circular.
 - **Particularidades:** Se recomienda que las imágenes sean con formato `.jpg` (versión ligera) o `.png` (transparencia).
 **No** se guardan los avatares que sean `null`, sino que 
 se mantiene el valor anteriormente guardado.
-
 - **Atributos Relacionados:** [Avatar](#avatar)
 - > **Ejemplo de uso:**
   > ```java

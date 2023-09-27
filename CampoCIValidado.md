@@ -14,7 +14,7 @@ Esta clase hereda de `JFormattedTextField`.
 - [Uso del CaretListener](#uso-del-caretlistener)
 - [Constructores](#constructores)
 - [Atributos de interés](#atributos-de-interés)
-- [Métodos implementados](#métodos-de-interés-)
+- [Métodos de interés](#métodos-de-interés-)
 - [Ejemplo de Uso](#ejemplo-de-uso)
 - [Código Fuente](#código-fuente)
 - [Clases utilizadas (Importaciones)](#clases-utilizadas-importaciones)
@@ -38,13 +38,224 @@ campoCIValidado.addCaretListener(new CaretListener() {
 
 El componente permite extraer cierta información acerca de la persona que le pertenece 
 el ci pasado, por lo que dentro del código del `CaretListener` podría extraerse la información 
-de sexo, edad y fecha de nacimiento si el ci pasado es válido. **Ver [ejemplo](#ejemplo-de-uso)**.
+de sexo, edad y fecha de nacimiento si el ci pasado es válido. **[Ver ejemplo](#ejemplo-de-uso)**.
+
 
 ## Constructores:
+- [Constructor vacío](#constructor-vacío)
+- [Constructor con rango de fecha](#constructor-con-rango-de-fecha)
 
+### Constructor vacío:
+- **Arquetipo:** `CampoCIValidado()`
+- **Descripción:** Permite construir el componente visual `CampoCIValidado`.
+- **Particularidades:** El componente es creado con [fecha mínima](#fecha-mínima) y [fecha máxima](#fecha-máxima) en `null`.
+Debido a que se usa un `MaskFormatter` internamente el componente lanza un `ParseException` que debe ser 
+manejado en un bloque `try/catch` o con `throws`.
+- > **Ejemplo de uso:**
+  > ```java
+  > try{
+  >    CampoCIValidado civ = new CampoCIValidado();
+  > }catch(ParseException e){
+  >    e.printStackTrace();
+  > }
+  > 
+  > ```
+
+
+### Constructor con rango de fecha:
+- **Arquetipo:** `CampoCIValidado(Date, Date)`
+- **Descripción:** Permite construir el componente visual `CampoCIValidado`.
+- **Particularidades:** El componente es creado con la [fecha mínima](#fecha-mínima) y [fecha máxima](#fecha-máxima) proporcionada.
+Debido a que se usa un `MaskFormatter` internamente el componente lanza un `ParseException` que debe ser 
+manejado en un bloque `try/catch` o con `throws`.
+- > **Ejemplo de uso:**
+  > ```java
+  > Date fechaMin = new Date(2002,4,5);
+  > Date fechaMax = new Date();
+  > try{
+  >    CampoCIValidado civ = new CampoCIValidado();
+  > }catch(ParseException e){
+  >    e.printStackTrace();
+  > }
+  > ```
+  
 ## Atributos de interés:
+- [Fecha mínima](#fecha-mínima)
+- [Fecha máxima](#fecha-máxima)
+- [CI válido](#ci-válido)
+- [Fecha de nacimiento acorde al CI](#fecha-de-nacimiento-acorde-al-ci)
+- [Edad acorde al CI](#edad-acorde-al-ci)
+- [Sexo acorde al CI (char)](#sexo-acorde-al-ci-char)
+- [Sexo acorde al CI (String)](#sexo-acorde-al-ci-string)
+
+
+### Fecha mínima:
+- **Arquetipo:** `Date fechaMin`
+- **Descripción:** `Date` que determina la fecha mínima de nacimiento a la que 
+puede referirse el ci introducido.
+- **Particularidades:** La fecha creada a la hora de validar la fecha de nacimiento del carnet de identidad, se crea 
+con 0:00:00:00, por tanto, tome esto en cuenta a la hora de declarar los rangos de fecha. 
+Si es `null` no se comprobará el rango inferior.
+- **Métodos Relacionados:** [Getter de fecha mínima](#getter-de-fecha-mínima) y [Setter de fecha mínima](#setter-de-fecha-mínima)
+
+### Fecha máxima:
+- **Arquetipo:** `Date fechaMax`
+- **Descripción:** `Date` que determina la fecha máxima de nacimiento a la que 
+puede referirse el ci introducido.
+- **Particularidades:** La fecha creada a la hora de validar la fecha de nacimiento del carnet de identidad, se crea 
+con 0:00:00:00, por tanto, tome esto en cuenta a la hora de declarar los rangos de fecha. 
+Si es `null` no se comprobará el rango superior.
+- **Métodos Relacionados:** [Getter de fecha máxima](#getter-de-fecha-máxima) y [Setter de fecha máxima](#setter-de-fecha-máxima)
+
+### CI válido:
+- **Arquetipo:** `boolean ciValido`
+- **Descripción:** `boolean` que determina si el carnet de identidad introducido es válido.
+- **Particularidades:** Gracias al sistema de validación, solamente es trabajar con dicho valor agregando
+un `CaretListener` a la implementación y determinando el comportamiento a seguir en caso de que
+se encuentre validado o no.
+- **Métodos Relacionados:** [Getter de ci válido](#getter-de-ci-válido)
+
+### Fecha de nacimiento acorde al CI:
+- **Arquetipo:** `Date fechaNacimientoCi`
+- **Descripción:** `Date` que determina la fecha de nacimiento que corresponde a la persona del 
+carnet de identidad introducido. 
+- **Particularidades:** Si el [ciValido](#ci-válido) es `false`, su valor se mantendrá en `null`.
+Considerar que en dependencia del rango de fechas introducido (o no), este valor puede arrojar resultados extraños.
+- **Métodos Relacionados:** [Getter de fecha de nacimiento acorde al ci](#getter-de-fecha-de-nacimiento-acorde-al-ci)
+
+### Edad acorde al CI:
+- **Arquetipo:** `Integer edad`
+- **Descripción:** `Integer` que determina la edad actual de la persona en dependencia del carnet de identidad 
+introducido.
+- **Particularidades:** Si el [ciValido](#ci-válido) es `false`, pues se mantendrá el valor en `null`.
+Considerar que en dependencia del rango de fechas introducido (o no), este valor puede arrojar resultados extraños.
+- **Métodos Relacionados:** [Getter de edad acorde al ci](#getter-de-edad-acorde-al-ci)
+
+### Sexo acorde al CI (char):
+- **Arquetipo:** `Character sexoChar`
+- **Descripción:** `Character` que determina el caracter de sexo (**F** o **M**) perteneciente a 
+la persona que corresponda el carnet de identidad introducido.
+- **Particularidades:** Si el [ciValido](#ci-válido) es `false`, pues se mantendrá el valor en `null`.
+Considerar que en dependencia del rango de fechas introducido (o no), este valor puede arrojar resultados extraños.
+- **Métodos Relacionados:** [Getter de sexo acorde al ci (char)](#getter-de-sexo-acorde-al-ci-char)
+
+### Sexo acorde al CI (String):
+- **Arquetipo:** `String sexoString`
+- **Descripción:** `String` que determina el nombre del sexo (**Femenino** o **Masculino**) perteneciente a 
+la persona que corresponda el carnet de identidad introducido.
+- **Particularidades:** Si el [ciValido](#ci-válido) es `false`, pues se mantendrá el valor en `null`.
+Considerar que en dependencia del rango de fechas introducido (o no), este valor puede arrojar resultados extraños.
+- **Métodos Relacionados:** [Getter de sexo acorde al ci (String)](#getter-de-sexo-acorde-al-ci-string)
+
 
 ## Métodos de interés: 
+- [Getter de fecha mínima](#getter-de-fecha-mínima)
+- [Setter de fecha mínima](#setter-de-fecha-mínima)
+- [Getter de fecha máxima](#getter-de-fecha-máxima)
+- [Setter de fecha máxima](#setter-de-fecha-máxima)
+- [Getter de CI válido](#getter-de-ci-válido)
+- [Getter de Fecha de nacimiento acorde al CI](#getter-de-fecha-de-nacimiento-acorde-al-ci)
+- [Getter de Edad acorde al CI](#getter-de-edad-acorde-al-ci)
+- [Getter de Sexo acorde al CI (char)](#getter-de-sexo-acorde-al-ci-char)
+- [Getter de Sexo acorde al CI (String)](#getter-de-sexo-acorde-al-ci-string)
+
+### Getter de fecha mínima:
+- **Arquetipo:** `getFechaMin()`
+- **Descripción:** Permite obtener la [fecha mínima](#fecha-mínima).
+- **Atributos Relacionados:** [Fecha mínima](#fecha-mínima)
+- > **Ejemplo de uso:**
+  > ```java
+  > CampoCIValidado civ = new CampoCIValidado(new Date(), null);
+  > Date fechaMin = civ.getFechaMin();
+  > ```
+
+### Setter de fecha mínima:
+- **Arquetipo:** `setFechaMin(Date)`
+- **Parámetros:** `Date` fecha mínima.
+- **Descripción:** Permite cambiar la [fecha mínima](#fecha-mínima).
+- **Particularidades:** Si la fecha máxima guardada es distinta de `null` y la fecha 
+mínima proporcionada también, si la fecha mínima es posterior a la fecha máxima, se lanza un 
+`IllegalArgumentException`.
+- **Atributos Relacionados:** [Fecha mínima](#fecha-mínima)
+- > **Ejemplo de uso:**
+  > ```java
+  > CampoCIValidado civ = new CampoCIValidado();
+  > civ.setFechaMin(new Date());
+  > ```
+
+### Getter de fecha máxima:
+- **Arquetipo:** `getFechaMax()`
+- **Descripción:** Permite obtener la [fecha máxima](#fecha-máxima).
+- **Atributos Relacionados:** [Fecha máxima](#fecha-máxima)
+- > **Ejemplo de uso:**
+  > ```java
+  > CampoCIValidado civ = new CampoCIValidado(null, new Date());
+  > Date fechaMax = civ.getFechaMax();
+  > ```
+
+### Setter de fecha máxima:
+- **Arquetipo:** `setFechaMax(Date)`
+- **Parámetros:** `Date` fecha máxima.
+- **Descripción:** Permite cambiar la [fecha máxima](#fecha-máxima).
+- **Particularidades:** Si la fecha máxima guardada es distinta de `null` y la fecha 
+mínima proporcionada también, si la fecha mínima es posterior a la fecha máxima, se lanza un 
+`IllegalArgumentException`.
+- **Atributos Relacionados:** [Fecha máxima](#fecha-máxima)
+- > **Ejemplo de uso:**
+  > ```java
+  > CampoCIValidado civ = new CampoCIValidado();
+  > civ.setFechaMax(new Date());
+  > ```
+
+### Getter de CI válido:
+- **Arquetipo:** `getCiValido()`
+- **Descripción:** Permite obtener [ciValido](#ci-válido).
+- **Atributos Relacionados:** [Ci válido](#ci-válido)
+- > **Ejemplo de uso:**
+  > ```java
+  > CampoCIValidado civ = new CampoCIValidado();
+  > boolean b = civ.getCiValido();
+  > ```
+
+### Getter de Fecha de nacimiento acorde al CI:
+- **Arquetipo:** `getFechaNacimientoCi()`
+- **Descripción:** Permite obtener [fechaNacimientoCi](#fecha-de-nacimiento-acorde-al-ci)
+- **Atributos Relacionados:** [Fecha de Nacimiento](#fecha-de-nacimiento-acorde-al-ci)
+- > **Ejemplo de uso:**
+  > ```java
+  > CampoCIValidado civ = new CampoCIValidado();
+  > Date d = civ.getFechaNacimientoCi();
+  > ```
+
+### Getter de Edad acorde al CI:
+- **Arquetipo:** `getEdad()`
+- **Descripción:** Permite obtener [edad](#edad-acorde-al-ci)
+- **Atributos Relacionados:** [Edad](#edad-acorde-al-ci)
+- > **Ejemplo de uso:**
+  > ```java
+  > CampoCIValidado civ = new CampoCIValidado();
+  > Integer i = civ.getEdad();
+  > ```
+
+### Getter de Sexo acorde al CI (char):
+- **Arquetipo:** `getSexoChar()`
+- **Descripción:** Permite obtener [sexoChar](#sexo-acorde-al-ci-char)
+- **Atributos Relacionados:** [Sexo Char](#sexo-acorde-al-ci-char)
+- > **Ejemplo de uso:**
+  > ```java
+  > CampoCIValidado civ = new CampoCIValidado();
+  > Character c = civ.getSexoChar();
+  > ```
+
+### Getter de Sexo acorde al CI (String):
+- **Arquetipo:** `getSexoString()` 
+- **Descripción:** Permite obtener [sexoString](#sexo-acorde-al-ci-string)
+- **Atributos Relacionados:** [Sexo String](#sexo-acorde-al-ci-string)
+- > **Ejemplo de uso:**
+  > ```java
+  > CampoCIValidado civ = new CampoCIValidado();
+  > String s = civ.getSexoString();
+  > ```
 
 ## Ejemplo de Uso:
 ```java

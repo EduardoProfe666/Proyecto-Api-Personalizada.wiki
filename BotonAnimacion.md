@@ -13,7 +13,7 @@ Este componente se visualiza mejor con los lafs de FlatLaf.
 ## Índice de Contenido
 - [Constructores](#constructores)
 - [Atributos de interés](#atributos-de-interés)
-- [Métodos implementados](#métodos-de-interés-)
+- [Métodos de interés](#métodos-de-interés-)
 - [Ejemplo de Uso](#ejemplo-de-uso)
 - [Código Fuente](#código-fuente)
 - [Clases utilizadas (Importaciones)](#clases-utilizadas-importaciones)
