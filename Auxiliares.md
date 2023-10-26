@@ -1,5 +1,9 @@
 <img src="assets/img/banner.png" width="100%">
 
+## Directorio de enlaces de los `notebooks` a Google Colab
+
+[](#directorio-de-enlaces-de-los-notebooks-a-google-colab)
+
 # Auxiliares:
 Clase de utilidades que contiene algunos métodos para el trabajo con `Date` y con el 
 carnet de identidad cubano, además de otros.
